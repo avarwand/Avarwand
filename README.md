@@ -51,6 +51,7 @@ This repository contains all **submodules**, each representing an individual sof
 | 4 | *AGm* | [Graphical Git manager](https://www.youtube.com/watch?v=nYi17ECRHMk) | … | … |
 | 5 | *AWT* | [Graphical Windows Toolset](https://www.youtube.com/watch?v=RaauN4R-830) | … | … |
 | 6 | *AVE* | [Video Editor with Max. flexibility over outputs](https://www.youtube.com/watch?v=K82pG2nk_Ls&t=3s) | … | … |
+| 7 | *ADAm* | [Easy Monitoring the whole Active Directory Users and Groups across all domains](https://www.youtube.com/watch?v=l4IxA9UQP9Q) | … | … |
 | … | … | … | … |
 
 
