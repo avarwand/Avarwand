@@ -106,3 +106,6 @@
 [submodule "Software/ADAm"]
 	path = Software/ADAm
 	url = git@github.com:avarwand/ADAm.git
+[submodule "Software/Pouly"]
+	path = Software/Pouly
+	url = git@github.com:avarwand/Pouly.git
