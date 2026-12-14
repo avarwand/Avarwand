@@ -109,3 +109,6 @@
 [submodule "Software/Pouly"]
 	path = Software/Pouly
 	url = git@github.com:avarwand/Pouly.git
+[submodule "Wiki_Pouly"]
+	path = Wiki_Pouly
+	url = https://github.com/avarwand/Pouly.wiki.git
