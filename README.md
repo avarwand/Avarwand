@@ -52,6 +52,7 @@ This repository contains all **submodules**, each representing an individual sof
 | 5 | *AWT* | [Graphical Windows Toolset](https://www.youtube.com/watch?v=RaauN4R-830) | … | … |
 | 6 | *AVE* | [Video Editor with Max. flexibility over outputs](https://www.youtube.com/watch?v=K82pG2nk_Ls&t=3s) | … | … |
 | 7 | *ADAm* | [Easy Monitoring the whole Active Directory Users and Groups across all domains](https://www.youtube.com/watch?v=l4IxA9UQP9Q) | … | … |
+| 8 | *Pouly* | [Easily and accurately analysing all financial income and expenses](https://www.youtube.com/watch?v=Q3E7hF1VC6M) | … | … |
 | … | … | … | … |
 
 
