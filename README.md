@@ -19,7 +19,7 @@ This repository is the **central hub** of the Avarwand ecosystem. Each of the in
 
 ## 🌴 The current blossoms of the Avarwand Software tree.
 
-<img width="6640" height="4728" alt="ASm_repositories_2026-12-242" src="https://github.com/user-attachments/assets/30d1c365-da9c-4430-9252-08a776d3e93b" />
+<img width="3314" height="2361" alt="ASm_repositories_2026-12-24" src="https://github.com/user-attachments/assets/ff800c0d-040d-4810-9502-39fabe87073a" />
 
 ---
 
