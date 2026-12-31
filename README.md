@@ -53,8 +53,8 @@ This repository contains all **submodules**, each representing an individual sof
 | 4 | *AGm* | [Graphical Git manager](https://www.youtube.com/watch?v=nYi17ECRHMk) | WinGet **Verified** & **Available** | *Avarwand.AGm* |
 | 5 | *AWT* | [Graphical Windows Toolset](https://www.youtube.com/watch?v=RaauN4R-830) | WinGet **Verified** & **Available** | *Avarwand.AWT* |
 | 6 | *AVE* | [Fast Video & Audio Editor with Max. flexibility over outputs](https://www.youtube.com/watch?v=K82pG2nk_Ls&t=3s) | WinGet **Verified** & **Available** | *Avarwand.AVE* |
-| 7 | *ADAm* | [Easy Monitoring the whole Active Directory Users and Groups across all domains](https://www.youtube.com/watch?v=l4IxA9UQP9Q) | … | … |
-| 8 | *Pouly* | [Easily and accurately analysing all financial income and expenses](https://www.youtube.com/watch?v=Q3E7hF1VC6M) | … | … |
+| 7 | *ADAm* | [Easy Monitoring the whole Active Directory Users and Groups across all domains](https://www.youtube.com/watch?v=l4IxA9UQP9Q) | WinGet **Verified** & **Available** | *Avarwand.AWT* |
+| 8 | *Pouly* | [Easily and accurately analysing all financial income and expenses](https://www.youtube.com/watch?v=Q3E7hF1VC6M) | WinGet **Verified** & **Available** | *Avarwand.AWT* |
 | … | … | … | … |
 
 
